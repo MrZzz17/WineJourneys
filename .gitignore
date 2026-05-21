@@ -1,0 +1,18 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+# Local preview / temp
+*.log
+.env
+.env.local
+# IDE / Cursor
+.cursor/
+.vscode/
+.idea/
+# Node / build artifacts (we don't use them, but keep clean)
+node_modules/
+dist/
+build/
